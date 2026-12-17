@@ -7,13 +7,13 @@ Keeps throwaway email addresses (Mailinator, temp-mail, YOPmail and about 110,00
 Requires Go 1.27 and Laravel Go 0.3.
 
 ```shell
-go get github.com/PoeStudiosOfficial/laravel-go-disposable-email
+go get github.com/BlinkSL/laravel-go-disposable-email
 ```
 
 List the package in `bootstrap/app.go`:
 
 ```go
-import disposable "github.com/PoeStudiosOfficial/laravel-go-disposable-email"
+import disposable "github.com/BlinkSL/laravel-go-disposable-email"
 
 func Options() laravel.Options {
 	return laravel.Options{

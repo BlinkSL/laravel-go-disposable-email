@@ -1,4 +1,4 @@
-module github.com/PoeStudiosOfficial/laravel-go-disposable-email
+module github.com/BlinkSL/laravel-go-disposable-email
 
 go 1.27
 

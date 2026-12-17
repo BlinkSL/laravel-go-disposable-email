@@ -15,7 +15,7 @@ import (
 	"go.laravel.com/validation/rule"
 	"go.laravel.com/web"
 
-	disposable "github.com/PoeStudiosOfficial/laravel-go-disposable-email"
+	disposable "github.com/BlinkSL/laravel-go-disposable-email"
 )
 
 // mailServers are the only domains with mail servers in these tests, which never ask the network.
